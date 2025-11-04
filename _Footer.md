@@ -1,1 +1,1 @@
-Esto es un foter!!
+Esto es un footer!!
